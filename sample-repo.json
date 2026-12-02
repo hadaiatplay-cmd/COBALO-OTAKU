@@ -1,0 +1,26 @@
+{
+  "formatVersion": 1,
+  "name": "My Test Repo",
+  "description": "Test repository",
+  "titles": [
+    {
+      "id": "bbb",
+      "type": "anime",
+      "title": "Big Buck Bunny",
+      "cover": "https://picsum.photos/seed/bbb/400/600",
+      "genres": ["Short film"],
+      "status": "Completed",
+      "popularity": 50,
+      "episodes": [
+        {
+          "id": "e1",
+          "number": 1,
+          "name": "Big Buck Bunny",
+          "sources": [
+            { "quality": "720p", "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" }
+          ]
+        }
+      ]
+    }
+  ]
+}
